@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">MathStep</string>
+    <string name="nav_solve">Solve</string>
+    <string name="nav_history">History</string>
+    <string name="nav_formulas">Formulas</string>
+
+    <string name="hero_title">Your Step-by-Step Math Tutor</string>
+    <string name="hero_subtitle">Type any sum or snap a photo of your notebook to understand every step clearly.</string>
+    <string name="hero_illustration_desc">Math notebook and geometry instruments illustration</string>
+
+    <string name="input_problem_label">Enter your math sum or word problem</string>
+    <string name="input_problem_hint">e.g. 2x² + 5x - 3 = 0 or Find area of circle r = 7</string>
+    <string name="btn_pick_photo">Gallery</string>
+    <string name="btn_take_photo">Camera</string>
+    <string name="btn_solve_step_by_step">Solve Step-by-Step</string>
+    <string name="btn_clear_input">Clear</string>
+    <string name="btn_remove_image">Remove attached photo</string>
+    <string name="attached_image_desc">Attached math problem photo</string>
+    <string name="camera_unavailable_error">Camera app is not available on this device. Try picking a photo from Gallery.</string>
+
+    <string name="label_explanation_lang">Explain in</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_hindi">Hindi</string>
+
+    <string name="label_learning_mode">Mode</string>
+    <string name="mode_full_steps">Full Steps</string>
+    <string name="mode_hint_first">Hint First</string>
+
+    <string name="section_try_example">Try a quick sum</string>
+    <string name="solving_loading_title">Working out the steps…</string>
+    <string name="solving_loading_subtitle">Checking formula, breaking down each line, and verifying the answer</string>
+
+    <string name="section_formula_used">Key Formula / Rule</string>
+    <string name="section_steps_header">Step-by-Step Solution</string>
+    <string name="btn_reveal_next_step">Reveal Next Step</string>
+    <string name="btn_show_all_steps">Show All Steps</string>
+    <string name="btn_step_by_step_walkthrough">Walk Through</string>
+    <string name="section_final_answer">Final Answer</string>
+    <string name="section_quick_tip">Exam Tip</string>
+    <string name="btn_bookmark_save">Save to Bookmarks</string>
+    <string name="btn_bookmark_saved">Saved</string>
+    <string name="btn_share_solution">Copy Solution</string>
+    <string name="solution_copied_msg">Solution copied to clipboard</string>
+
+    <string name="doubt_section_title">Have a doubt on this sum?</string>
+    <string name="doubt_input_hint">Ask why a step works or request another method…</string>
+    <string name="btn_send_doubt">Ask</string>
+
+    <string name="history_title">Solved Sums</string>
+    <string name="history_search_hint">Search topic, equation, or answer…</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_saved">Saved</string>
+    <string name="history_empty_title">No solved sums yet</string>
+    <string name="history_empty_subtitle">Solve your first equation or word problem and it will be saved here for quick revision.</string>
+    <string name="history_delete_desc">Delete solved sum</string>
+
+    <string name="formulas_title">Formula Sheet</string>
+    <string name="formulas_subtitle">Essential math formulas &amp; quick examples to practice</string>
+    <string name="btn_try_formula_example">Practice this sum</string>
+
+    <string name="error_empty_problem">Please enter a math problem or attach a photo first.</string>
+    <string name="btn_retry">Try Again</string>
+</resources>

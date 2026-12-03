@@ -1,0 +1,6 @@
+{
+  "name": "MathStep",
+  "description": "Step-by-step math problem solver and tutor for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
